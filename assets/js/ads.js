@@ -20,6 +20,8 @@
     document.head.appendChild(s);
   }
 
+  if (CFG.ADS_ENABLED === false) return;
+
   var slots = CFG.ADSENSE_SLOTS || {};
   var boxes = document.querySelectorAll("[data-ad-slot]");
   Array.prototype.forEach.call(boxes, function (box) {
