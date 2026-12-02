@@ -172,6 +172,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Keyboard shortcut",
     ab3_b: "Press 1–7 anywhere on the main screen to instantly apply that stretch resolution, in order, top to bottom.",
     email_copied: "Email copied",
+    nav_guides: "Guides",
+    footer_faq: "FAQ",
+    footer_changelog: "Changelog",
   },
   fr: {
     nav_home: "Accueil",
@@ -291,6 +294,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Raccourci clavier",
     ab3_b: "Appuyez sur 1–7 n'importe où sur l'écran principal pour appliquer instantanément cette résolution étirée, dans l'ordre, de haut en bas.",
     email_copied: "Email copié",
+    nav_guides: "Guides",
+    footer_faq: "FAQ",
+    footer_changelog: "Notes de version",
   },
   es: {
     nav_home: "Inicio",
@@ -410,6 +416,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Atajo de teclado",
     ab3_b: "Pulsa 1–7 en cualquier parte de la pantalla principal para aplicar al instante esa resolución estirada, en orden, de arriba a abajo.",
     email_copied: "Email copiado",
+    nav_guides: "Guías",
+    footer_faq: "Preguntas frecuentes",
+    footer_changelog: "Novedades",
   },
   de: {
     nav_home: "Start",
@@ -529,6 +538,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Tastenkürzel",
     ab3_b: "Drücke 1–7 auf dem Hauptbildschirm, um diese gestreckte Auflösung sofort anzuwenden, der Reihe nach von oben nach unten.",
     email_copied: "E-Mail kopiert",
+    nav_guides: "Anleitungen",
+    footer_faq: "FAQ",
+    footer_changelog: "Änderungen",
   },
   it: {
     nav_home: "Home",
@@ -648,6 +660,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Scorciatoia da tastiera",
     ab3_b: "Premi 1–7 ovunque nella schermata principale per applicare istantaneamente quella risoluzione stirata, in ordine, dall'alto in basso.",
     email_copied: "Email copiata",
+    nav_guides: "Guide",
+    footer_faq: "FAQ",
+    footer_changelog: "Novità",
   },
   pt: {
     nav_home: "Início",
@@ -767,6 +782,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Atalho de teclado",
     ab3_b: "Pressione 1–7 em qualquer lugar da tela principal para aplicar instantaneamente aquela resolução esticada, em ordem, de cima para baixo.",
     email_copied: "Email copiado",
+    nav_guides: "Guias",
+    footer_faq: "Perguntas frequentes",
+    footer_changelog: "Novidades",
   },
   tr: {
     nav_home: "Anasayfa",
@@ -886,6 +904,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Klavye kısayolu",
     ab3_b: "Ana ekranda herhangi bir yerde 1–7 tuşlarına basarak yukarıdan aşağıya sırayla o gerilmiş çözünürlüğü anında uygulayın.",
     email_copied: "E-posta kopyalandı",
+    nav_guides: "Rehberler",
+    footer_faq: "SSS",
+    footer_changelog: "Sürüm notları",
   },
   pl: {
     nav_home: "Start",
@@ -1005,6 +1026,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Skrót klawiszowy",
     ab3_b: "Naciśnij 1–7 w dowolnym miejscu na głównym ekranie, żeby natychmiast zastosować tę rozciągniętą rozdzielczość, po kolei, od góry do dołu.",
     email_copied: "Skopiowano e-mail",
+    nav_guides: "Poradniki",
+    footer_faq: "FAQ",
+    footer_changelog: "Lista zmian",
   },
   ru: {
     nav_home: "Главная",
@@ -1124,6 +1148,9 @@ window.SNAPRES_I18N = {
     ab3_t: "Горячая клавиша",
     ab3_b: "Нажмите 1–7 в любом месте главного экрана, чтобы мгновенно применить это растянутое разрешение по порядку, сверху вниз.",
     email_copied: "Email скопирован",
+    nav_guides: "Руководства",
+    footer_faq: "Вопросы и ответы",
+    footer_changelog: "Список изменений",
   },
   ar: {
     nav_home: "الرئيسية",
@@ -1243,6 +1270,9 @@ window.SNAPRES_I18N = {
     ab3_t: "اختصار لوحة المفاتيح",
     ab3_b: "اضغط 1–7 في أي مكان بالشاشة الرئيسية لتطبيق تلك الدقة الممدودة فورًا، بالترتيب من الأعلى إلى الأسفل.",
     email_copied: "تم نسخ البريد الإلكتروني",
+    nav_guides: "الأدلة",
+    footer_faq: "الأسئلة الشائعة",
+    footer_changelog: "سجل التغييرات",
   },
   lv: {
     nav_home: "Sākums",
@@ -1362,5 +1392,8 @@ window.SNAPRES_I18N = {
     ab3_t: "Īsinājumtaustiņš",
     ab3_b: "Nospiediet 1–7 jebkurā vietā galvenajā ekrānā, lai uzreiz pielietotu attiecīgo izstiepto izšķirtspēju, secīgi no augšas uz leju.",
     email_copied: "E-pasts nokopēts",
+    nav_guides: "Ceļveži",
+    footer_faq: "Biežāk uzdotie jautājumi",
+    footer_changelog: "Izmaiņu saraksts",
   },
 };

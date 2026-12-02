@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnapRes Changelog | SnapRes</title>
+<meta name="description" content="What changed in each version of SnapRes, from the 2.0.0 rebuild to the 2.1.0 setup update.">
+<link rel="canonical" href="https://snapres.online/changelog/">
+<meta name="google-adsense-account" content="ca-pub-4877016790191203">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4877016790191203" crossorigin="anonymous"></script>
+<link rel="icon" href="/assets/icons/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/img/Logo_Main.png">
+<link rel="stylesheet" href="/assets/css/tokens.css">
+<link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body data-page="faq">
+<div class="page-veil"></div>
+
+<nav class="nav">
+  <a class="nav__brand" href="/">
+    <span class="nav__mark"><img data-logo data-src-dark="/assets/img/Logo_Dark.png" data-src-light="/assets/img/Logo_Main.png" src="/assets/img/Logo_Dark.png" alt="" width="26" height="26"></span>
+    <span class="nav__word">SnapRes</span>
+  </a>
+
+  <div class="nav__links" data-nav-links>
+    <a class="nav__link" data-page="home" data-i18n="nav_home" href="/">Home</a>
+    <a class="nav__link" data-page="download" data-i18n="nav_download" href="/download">Download</a>
+    <a class="nav__link" data-page="about" data-i18n="nav_about" href="/about">About</a>
+    <a class="nav__link" data-page="guides" data-i18n="nav_guides" href="/guides/">Guides</a>
+  </div>
+
+  <div class="nav__tools">
+    <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+    </button>
+    <a class="icon-btn" data-cfg="GITHUB_REPO_URL" href="https://github.com/bkuwu/SnapRes" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+    </a>
+    <button class="icon-btn nav__burger" data-nav-burger aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="section" style="padding-top:168px; padding-bottom:20px;">
+  <div class="container" style="max-width:760px;">
+    <p class="eyebrow reveal">Releases</p>
+    <h1 class="reveal" style="font-size:clamp(34px,5vw,56px); margin-top:16px;">Changelog</h1>
+    <p class="lead reveal">What changed in each version of SnapRes.</p>
+  </div>
+</header>
+
+<section class="section" style="padding-top:10px;">
+  <div class="container prose">
+<h2>2.1.0: Setup got a lot easier</h2>
+<ul>
+<li>Added Add to Windows. Resolutions marked Not available can now be added with one click, on NVIDIA, AMD and Intel.</li>
+<li>Added Available and Not available status labels to every resolution, including presets, reverts and saved profiles.</li>
+<li>Added an info button on Add to Windows that explains the screen may go black for a moment.</li>
+<li>Added right click to remove an available resolution from Windows.</li>
+<li>Added Go and Fix buttons to the setup guide, including automatic GPU scaling to full screen.</li>
+<li>Renovated the setup guide with a new layout and clearer notes for NVIDIA, AMD and Intel.</li>
+<li>Added loading screens, success popups and clear error messages for adding, removing and fixing.</li>
+<li>New tagline: all you need for true stretched res is SnapRes.</li>
+</ul>
+<h2>2.0.0: A new foundation</h2>
+<ul>
+<li>Added a utility to disable the monitor driver with one button inside SnapRes.</li>
+<li>Switched from CustomTkinter Python to HTML and CSS through Electron.</li>
+<li>Renovated the whole interface, from buttons to animations.</li>
+<li>Switched from a portable EXE to a proper installer.</li>
+<li>Added a language switcher with around ten languages.</li>
+</ul>
+<p>Every release and its installer is listed on the <a href="https://github.com/bkuwu/SnapRes/releases" target="_blank" rel="noopener">GitHub releases page</a>.</p>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <hr class="rule">
+    <div class="footer__top" style="padding-top:44px;">
+      <div class="footer__brand">
+        <div class="nav__brand"><span class="nav__mark"><img data-logo data-src-dark="/assets/img/Logo_Dark.png" data-src-light="/assets/img/Logo_Main.png" src="/assets/img/Logo_Dark.png" alt="" width="22" height="22"></span><span class="nav__word">SnapRes</span></div>
+        <p data-i18n="footer_tagline">A one-click stretched-resolution switcher, built for players who'd rather be in the game than in display settings.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4 data-i18n="footer_product">Product</h4>
+          <a href="/" data-i18n="footer_home">Home</a>
+          <a href="/download" data-i18n="footer_download">Download</a>
+          <a href="/about" data-i18n="footer_about">About</a>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer_connect">Connect</h4>
+          <a data-cfg="YOUTUBE_URL" href="https://www.youtube.com/@bkuu12" target="_blank" rel="noopener" data-i18n="footer_youtube">YouTube</a>
+          <a data-cfg="DISCORD_URL" href="https://discord.gg/MzX9wJ6Tyf" target="_blank" rel="noopener" data-i18n="footer_discord">Discord</a>
+          <a data-cfg="GITHUB_REPO_URL" href="https://github.com/bkuwu/SnapRes" target="_blank" rel="noopener" data-i18n="footer_github">GitHub</a>
+          <a data-cfg="CONTACT_EMAIL" data-cfg-text="CONTACT_EMAIL" href="mailto:hakobennadja66@gmail.com" data-i18n="footer_email">Email</a>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer_resources">Resources</h4>
+          <a href="/about#credits" data-i18n="footer_credits">Credits</a>
+          <a href="/guides/" data-i18n="nav_guides">Guides</a>
+          <a href="/faq/" data-i18n="footer_faq">FAQ</a>
+          <a href="/changelog/" data-i18n="footer_changelog">Changelog</a>
+          <a href="/privacy">Privacy</a>
+        </div>
+      </div>
+    </div>
+    <hr class="rule">
+    <div class="footer__bottom">
+      <p class="footer__copy" data-i18n="footer_copy">SnapRes · built by bku.</p>
+      <div class="lang-select">
+        <button class="lang-select__btn" data-lang-toggle type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 6 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-6-3.8-9s1.3-6.3 3.8-9z"/></svg>
+          <span data-lang-label>English</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="lang-select__menu" data-lang-menu></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/config.js"></script>
+<script src="/assets/js/ads.js"></script>
+<script src="/assets/js/analytics.js"></script>
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>

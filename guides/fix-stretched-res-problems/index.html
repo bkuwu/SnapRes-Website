@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stretched Res Not Working? Fixes for Black Bars and More | SnapRes</title>
+<meta name="description" content="Common stretched resolution problems and their fixes: black bars, resolutions marked Not available, black screens, and games that ignore the change.">
+<link rel="canonical" href="https://snapres.online/guides/fix-stretched-res-problems/">
+<meta name="google-adsense-account" content="ca-pub-4877016790191203">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4877016790191203" crossorigin="anonymous"></script>
+<link rel="icon" href="/assets/icons/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/img/Logo_Main.png">
+<link rel="stylesheet" href="/assets/css/tokens.css">
+<link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body data-page="guides">
+<div class="page-veil"></div>
+
+<nav class="nav">
+  <a class="nav__brand" href="/">
+    <span class="nav__mark"><img data-logo data-src-dark="/assets/img/Logo_Dark.png" data-src-light="/assets/img/Logo_Main.png" src="/assets/img/Logo_Dark.png" alt="" width="26" height="26"></span>
+    <span class="nav__word">SnapRes</span>
+  </a>
+
+  <div class="nav__links" data-nav-links>
+    <a class="nav__link" data-page="home" data-i18n="nav_home" href="/">Home</a>
+    <a class="nav__link" data-page="download" data-i18n="nav_download" href="/download">Download</a>
+    <a class="nav__link" data-page="about" data-i18n="nav_about" href="/about">About</a>
+    <a class="nav__link" data-page="guides" data-i18n="nav_guides" href="/guides/">Guides</a>
+  </div>
+
+  <div class="nav__tools">
+    <button class="icon-btn" data-theme-toggle aria-label="Toggle theme">
+      <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>
+    </button>
+    <a class="icon-btn" data-cfg="GITHUB_REPO_URL" href="https://github.com/bkuwu/SnapRes" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.64 1.59.24 2.76.12 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+    </a>
+    <button class="icon-btn nav__burger" data-nav-burger aria-label="Menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
+
+<header class="section" style="padding-top:168px; padding-bottom:20px;">
+  <div class="container" style="max-width:760px;">
+    <p class="crumbs reveal"><a href="/guides/">Guides</a> / Stretched Res Not Working?</p>
+    <p class="eyebrow reveal">Guide</p>
+    <h1 class="reveal" style="font-size:clamp(34px,5vw,56px); margin-top:16px;">Stretched Res Not Working?</h1>
+    <p class="lead reveal">Almost every stretched res problem comes down to one of a handful of causes. Work through the list below from the top. Each fix takes a minute or two.</p>
+    <p class="byline reveal">By bku · Updated December 2026</p>
+  </div>
+</header>
+
+<section class="section" style="padding-top:10px;">
+  <div class="container prose">
+<figure class="figure"><div class="snapframe__shot snapframe__shot--bare"><img data-shot data-src-dark="/assets/img/driver_dark.png" data-src-light="/assets/img/driver_light.png" src="/assets/img/driver_dark.png" alt="The monitor driver card in SnapRes showing the driver is off" width="672" height="54" loading="lazy"></div></figure>
+<h2>I see black bars on the sides</h2>
+<p>Black bars mean the picture is keeping its shape instead of stretching. Check these in order:</p>
+<ol>
+<li>Your graphics driver scaling is set to full screen on the GPU. In SnapRes, open the setup guide and press Fix, then look at the setting in your driver. The guides for <a href="/guides/stretched-res-nvidia/">NVIDIA</a>, <a href="/guides/stretched-res-amd/">AMD</a> and <a href="/guides/stretched-res-intel/">Intel</a> show where it is.</li>
+<li>The monitor driver is turned off. The driver card above the resolution buttons should say it is off.</li>
+<li>Your game is in windowed fullscreen with the aspect ratio method set to Fill.</li>
+</ol>
+
+<h2>A resolution says Not available</h2>
+<p>It means Windows does not know that resolution yet. Hover the button, click Add to Windows and approve the prompt. If SnapRes refuses, your monitor cannot display that resolution, and SnapRes will not add anything the monitor cannot show. In that case choose a different resolution.</p>
+
+<h2>My screen went black for a few seconds</h2>
+<p>That is expected when a resolution is added or when Fix changes your scaling mode, because the graphics driver restarts. It should come back on its own within a few seconds. If it does not come back, wait a little longer before touching anything, then restart the PC if needed.</p>
+
+<h2>The game ignores the resolution change</h2>
+<ul>
+<li>Switch only after you are fully loaded into the game, not at the menu.</li>
+<li>Make sure the game is in windowed fullscreen so it follows the desktop.</li>
+<li>Some games use their own resolution list or force a fixed aspect ratio. Those cannot be stretched this way.</li>
+</ul>
+
+<h2>I want my normal resolution back</h2>
+<p>Click one of the Revert Back resolutions in SnapRes, such as 1920x1080. You can also turn the monitor driver back on from its card, which returns you to your monitor's native resolution automatically. As a last resort, open Windows Settings, then System, then Display, and choose the recommended resolution.</p>
+
+<h2>I want to remove a resolution I added</h2>
+<p>Right click a resolution marked Available and remove it from Windows. This works for the presets and for resolutions you saved as profiles.</p>
+
+<h2>Windows warns me when I install</h2>
+<p>SnapRes is not signed with a paid code signing certificate, so Windows SmartScreen may warn you the first time you run the installer. Choose More info and then Run anyway. The full source code is on <a href="https://github.com/bkuwu/SnapRes" target="_blank" rel="noopener">GitHub</a>, so you can read what it does or build it yourself.</p>
+
+<h2>Still stuck</h2>
+<p>Read the <a href="/faq/">FAQ</a>, then ask in the <a href="https://discord.gg/MzX9wJ6Tyf" target="_blank" rel="noopener">Discord</a> or open an issue on GitHub. Say which graphics card you have and which step fails, and it is much easier to help.</p>
+<h2>More guides</h2>
+<div class="guide-grid"><a class="guide-card guide-card--small" href="/guides/what-is-stretched-res/"><span class="guide-card__t">What Is Stretched Res?</span></a><a class="guide-card guide-card--small" href="/guides/stretched-res-nvidia/"><span class="guide-card__t">Stretched Res on NVIDIA</span></a><a class="guide-card guide-card--small" href="/guides/stretched-res-amd/"><span class="guide-card__t">Stretched Res on AMD</span></a><a class="guide-card guide-card--small" href="/guides/stretched-res-intel/"><span class="guide-card__t">Stretched Res on Intel</span></a><a class="guide-card guide-card--small" href="/guides/valorant-stretched-res/"><span class="guide-card__t">In-Game Settings for Stretched Res</span></a><a class="guide-card guide-card--small" href="/faq/"><span class="guide-card__t">FAQ</span></a></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <hr class="rule">
+    <div class="footer__top" style="padding-top:44px;">
+      <div class="footer__brand">
+        <div class="nav__brand"><span class="nav__mark"><img data-logo data-src-dark="/assets/img/Logo_Dark.png" data-src-light="/assets/img/Logo_Main.png" src="/assets/img/Logo_Dark.png" alt="" width="22" height="22"></span><span class="nav__word">SnapRes</span></div>
+        <p data-i18n="footer_tagline">A one-click stretched-resolution switcher, built for players who'd rather be in the game than in display settings.</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <h4 data-i18n="footer_product">Product</h4>
+          <a href="/" data-i18n="footer_home">Home</a>
+          <a href="/download" data-i18n="footer_download">Download</a>
+          <a href="/about" data-i18n="footer_about">About</a>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer_connect">Connect</h4>
+          <a data-cfg="YOUTUBE_URL" href="https://www.youtube.com/@bkuu12" target="_blank" rel="noopener" data-i18n="footer_youtube">YouTube</a>
+          <a data-cfg="DISCORD_URL" href="https://discord.gg/MzX9wJ6Tyf" target="_blank" rel="noopener" data-i18n="footer_discord">Discord</a>
+          <a data-cfg="GITHUB_REPO_URL" href="https://github.com/bkuwu/SnapRes" target="_blank" rel="noopener" data-i18n="footer_github">GitHub</a>
+          <a data-cfg="CONTACT_EMAIL" data-cfg-text="CONTACT_EMAIL" href="mailto:hakobennadja66@gmail.com" data-i18n="footer_email">Email</a>
+        </div>
+        <div class="footer__col">
+          <h4 data-i18n="footer_resources">Resources</h4>
+          <a href="/about#credits" data-i18n="footer_credits">Credits</a>
+          <a href="/guides/" data-i18n="nav_guides">Guides</a>
+          <a href="/faq/" data-i18n="footer_faq">FAQ</a>
+          <a href="/changelog/" data-i18n="footer_changelog">Changelog</a>
+          <a href="/privacy">Privacy</a>
+        </div>
+      </div>
+    </div>
+    <hr class="rule">
+    <div class="footer__bottom">
+      <p class="footer__copy" data-i18n="footer_copy">SnapRes · built by bku.</p>
+      <div class="lang-select">
+        <button class="lang-select__btn" data-lang-toggle type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 6 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-6-3.8-9s1.3-6.3 3.8-9z"/></svg>
+          <span data-lang-label>English</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="lang-select__menu" data-lang-menu></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="/assets/js/config.js"></script>
+<script src="/assets/js/ads.js"></script>
+<script src="/assets/js/analytics.js"></script>
+<script src="/assets/js/i18n.js"></script>
+<script src="/assets/js/app.js"></script>
+</body>
+</html>
